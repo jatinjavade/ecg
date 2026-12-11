@@ -1,0 +1,9 @@
+[project]
+name = "cardiac-pdf-verifier"
+version = "0.1.0"
+description = "Regulatory-ready Resting ECG & CTMT PDF triage, digitization, signal verification, and clinical reconciliation platform."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
